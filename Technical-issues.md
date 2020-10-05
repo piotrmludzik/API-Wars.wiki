@@ -3,7 +3,9 @@
 ## Technical description
 The application was written in accordance with the MVC architecture. The individual logical layers have been separated from each other.
 
-The program consists of the server part and the client application. Communication between them takes place using the REST API usign AJAX in JSON format. Star Wars data is only collected by the server with an external [The Star Wars API](https://swapi.dev/). Then, before sending them to the client, the data is properly formatted.
+The program consists of the server part and the client application. Communication between them takes place using the REST API usign AJAX in JSON format. Star Wars data is only collected by the server with an external [The Star Wars API](https://swapi.dev/). Before sending them to the client, the data is properly formatted, taking into account the regional settings (e.g. the display of the decimal separator).
+
+Dynamic functions are used to display individual subjects, also the code was not repetitive.
 
 The application was written in mind of the principle that the server performs all queries and data operations, while the client performs only the necessary operations. Therefore, client-side inquiries only go to the server.
 
