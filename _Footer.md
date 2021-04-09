@@ -1,1 +1,1 @@
-Navigation: [Home](Home) | [Exercise](Exercise) | [Technical information](Technical-information)
+API Wars Wiki: [Home](Home) | [Exercise](Exercise) | [Technical information](Technical-information)
