@@ -1,4 +1,4 @@
-# API Wars | Exercise
+# API Wars Wiki | Exercise
 
 ## Story
 
