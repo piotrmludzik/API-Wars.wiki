@@ -98,7 +98,3 @@ Valid response pattern:
     }
 }
 ```
-
-
----
-Go back to [Wiki Home](Home|Home)

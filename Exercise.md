@@ -136,7 +136,3 @@ To start your project click [this link](https://journey.code.cool/v2/project/sol
 - [Web storage mechanisms](https://learn.code.cool/full-stack/#/../pages/javascript/web-storage-mechanisms.md)
 - [Database glossary](https://learn.code.cool/full-stack/#/../pages/sql/database-glossary)
 - [Flask's jsonify function](https://flask.palletsprojects.com/en/1.1.x/api/#flask.json.jsonify)
-
-
----
-Go back to [Wiki Home](Home|Home)
