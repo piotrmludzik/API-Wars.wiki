@@ -1,4 +1,4 @@
-# API Wars | Wiki Home
+# API Wars Wiki | Home
 
 Welcome to the Piotr Mludzik Project's API-WARS wiki!
 
