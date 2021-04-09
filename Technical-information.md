@@ -70,30 +70,30 @@ while the client performs only the necessary operations. Therefore, client-side 
 
 ## API structure
 Valid request pattern:
-```json
+```yaml
 {
-  'api_wars':
+  "api_wars":
     {
-      'swapi':
+      "swapi":
         {
-          'request': [list of the url requests to the swapi api database]
+          "request": [<list of the url requests to the swapi api database>]
         },
-      'modal window':
+      "modal window":
         {
-          'subject': 'the subject name string'
+          "subject": "<the subject name string>"
         }
     }
 }
 ```
 
 Valid response pattern:
-```json
+```yaml
 {
-  'api_wars':
+  "api_wars":
     {
-      'modal window':
+      "modal window":
         {
-          'injection code': 'html string with data for injection to modal window'
+          "injection code": "<html string with data for injection to modal window>"
         }
     }
 }
