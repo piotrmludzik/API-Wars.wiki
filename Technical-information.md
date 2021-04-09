@@ -1,4 +1,4 @@
-# API Wars | Technical information
+# API Wars Wiki | Technical information
 
 
 ## Table of Contents
