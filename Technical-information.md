@@ -9,6 +9,7 @@
 
 
 ## Technical description
+
 The application was written in accordance with the MVC architecture. The individual logical layers have been separated
 from each other.
 
@@ -24,6 +25,7 @@ while the client performs only the necessary operations. Therefore, client-side 
 
 
 ## Project structure
+
 ```shell
 .
 ├── modules                             # python modules
@@ -69,6 +71,7 @@ while the client performs only the necessary operations. Therefore, client-side 
 
 
 ## API structure
+
 Valid request pattern:
 ```yaml
 {

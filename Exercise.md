@@ -1,16 +1,15 @@
 # API Wars Wiki | Exercise
 
+
 ## Story
 
-Because you are so awesome, a golden humanoid droid want to meet you in the
-nearest Canteen....
+Because you are so awesome, a golden humanoid droid want to meet you in the nearest Canteen....
 
-[Watch this
-intro!](https://starwarsintrocreator.kassellabs.io/?ref=redirect#!/BM1kT5Ezi0Q0b-Ell8TE)
+[Watch this intro!](https://starwarsintrocreator.kassellabs.io/?ref=redirect#!/BM1kT5Ezi0Q0b-Ell8TE)
 
-Your task is to create a little web application which shows data about the Star
-Wars universe, store visitor preferences with cookies and handle user login with
-sessions.
+Your task is to create a little web application which shows data about the Star Wars universe, store visitor preferences
+with cookies and handle user login with sessions.
+
 
 ## What are you going to learn?
 
@@ -21,6 +20,7 @@ sessions.
 - session handling,
 - simple queries in SQL,
 - password storage.
+
 
 ## Tasks
 
@@ -80,10 +80,12 @@ sessions.
     - A nice background image is used, that fits nicely to the site and does not draw your attention out from actual content
     - Bootstrap is used with non-default colors is used (custom build, or a bootswatch theme)
 
+
 ## General requirements
 
 - For the whole assignment, get the data using [The Star Wars API](https://swapi.dev/)
 - The page doesn't show a server error anytime during the review
+
 
 ## Hints
 
@@ -118,9 +120,11 @@ sessions.
     - `user_id` : integer, foreign_key
     - `submission_time` : datetime
 
+
 ## Starting your project
 
 To start your project click [this link](https://journey.code.cool/v2/project/solo/blueprint/api-wars/python).
+
 
 ## Background materials
 
